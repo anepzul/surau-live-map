@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+  }
+
+  button,
+  a[href],
+  select,
+  summary,
+  input[type='checkbox'],
+  input[type='radio'],
+  label[for] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #0f5c48;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom Leaflet pin styling */
+.surau-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.surau-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.surau-pin:hover,
+.surau-pin--selected {
+  transform: scale(1.22);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.36);
+}
+
+.surau-pin--selected {
+  border-width: 3px;
+  outline: 3px solid rgba(15, 92, 72, 0.35);
+}
+
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  z-index: 0;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #e7e5e4 !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08) !important;
+}
+
+.leaflet-control-zoom a {
+  color: #1c1917 !important;
+}
+
+/* Clean horizontal scrollbar hiding for filter strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .surau-pin {
+    transition: none;
+  }
+}
