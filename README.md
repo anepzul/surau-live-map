@@ -5,7 +5,7 @@ A real-time community status map for suraus and mosques across **Kuala Lumpur**,
 ## Key Features
 
 - **Kuala Lumpur Hotspot Coverage:** Pre-seeded with 16 major KL mosques and mall/transit suraus (Suria KLCC, Masjid As-Syakirin, Pavilion KL, The Exchange TRX, Masjid Negara, Masjid Jamek, Mid Valley, The Gardens, NU Sentral, LaLaport BBCC, MyTOWN, Sunway Velocity, Masjid Wilayah, Publika, Bangsar Village II, Berjaya Times Square).
-- **Color-Coded Live Pins:** Interactive OpenStreetMap/CartoDB map (via Leaflet — zero API keys or billing cards required) showing **Quiet (Q)**, **Moderate (M)**, **Packed (P)**, and **Expired / No Recent Report (?)**.
+- **Color-Coded Live Pins:** Interactive OpenStreetMap map (via Leaflet — zero API keys or billing cards required) showing **Quiet (Q)**, **Moderate (M)**, **Packed (P)**, and **Expired / No Recent Report (?)**.
 - **Exact Indoor Wayfinding:** Highlights exact mall floor, wing, and lift/escalator directions.
 - **KL Prayer & Iqamah Countdown:** Pulls JAKIM-method Kuala Lumpur prayer times (with offline fallback) and calculates per-surau estimated Iqamah windows.
 - **1-Tap Live Updates & Confirmation:** Frictionless Waze-style reporting (Crowd, Wudu Queue, Telekung Status, optional 1-line tip) with a 60-second anti-spam cooldown and "Confirm accurate" voting.
